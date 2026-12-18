@@ -60,6 +60,14 @@ hl.window_rule({
 	confine_pointer = true,
 })
 
+hl.window_rule({
+	match = {
+		workspace = 'special:gaming',
+		float = true,
+	},
+	confine_pointer = false,
+})
+
 hl.workspace_rule({
 	workspace = 'special:gaming',
 	decorate = false,
