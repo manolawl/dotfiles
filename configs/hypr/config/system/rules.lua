@@ -55,6 +55,11 @@ hl.window_rule({
 })
 
 -- -- -- >> STEAM
+--
+hl.window_rule({
+	match = { workspace = 'special:gaming' },
+	center = true
+})
 hl.workspace_rule({
 	workspace = 'special:gaming',
 	decorate = false,
